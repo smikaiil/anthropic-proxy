@@ -1,4 +1,4 @@
-# anthropic-proxyconst https = require('https');
+const https = require('https');
 const http = require('http');
 
 http.createServer((req, res) => {
@@ -21,12 +21,3 @@ http.createServer((req, res) => {
   });
   req.pipe(proxy);
 }).listen(process.env.PORT || 3000);
-
-{
-  "name": "anthropic-proxy",
-  "version": "1.0.0",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  }
-}
